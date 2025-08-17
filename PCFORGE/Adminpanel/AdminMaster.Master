@@ -1,0 +1,66 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="AdminMaster.master.cs" Inherits="PCFORGE.Adminpanel.AdminMaster" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <link href="assests/adminpanelcss.css" rel="stylesheet" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+
+        <div class="header">
+            <a href="Default.aspx">
+                <img src="fotolar/pcforge.jpg" width="200px" />
+            </a>
+            <h1 class="sayfaadi">PCFORGE</h1>
+            <div class="container">
+                <div class="menuitem">
+                    <a href="Default.aspx">
+                        <div>ANASAYFA</div>
+                    </a>
+                    <asp:Panel ID="pnl_adminicin" runat="server" Visible="true">
+                        <label>KULLANICI İŞLEMLERİ</label>
+                        <a href="#">
+                            <div class="menuitem">Kullanıcı Listele</div>
+                        </a>
+                        <a href="#">
+                            <div class="menuitem">Kullanıcı Ekle</div>
+                        </a>
+                    </asp:Panel>
+                    <label>KATEGORİ İŞLEMLERİ</label>
+                    <a href="#">
+                        <div class="menuitem">Kategori Listele</div>
+                    </a>
+                    <a href="#">
+                        <div class="menuitem">Kategori Ekle</div>
+                    </a>
+                    <label>MARKA İŞLEMLERİ</label>
+                    <a href="#">
+                        <div class="menuitem">Marka Listele</div>
+                    </a>
+                    <a href="#">
+                        <div class="menuitem">Marka Ekle</div>
+                    </a>
+                    <label>PARÇA İŞLEMLERİ</label>
+                    <a href="#">
+                        <div class="menuitem">Parça Listele</div>
+                    </a>
+                    <a href="#">
+                        <div class="menuitem">Parça Ekle</div>
+                    </a>
+                    <label>YORUM İŞLEMLERİ</label>
+                    <a href="#">
+                        <div class="menuitem">Yorum Listele</div>
+                    </a>
+                </div>
+            </div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+    </form>
+</body>
+</html>

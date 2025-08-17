@@ -1,0 +1,6 @@
+C:\Users\Oece8\source\repos\PCFORGE\DataAccsesLayer\bin\Debug\DataAccsesLayer.dll
+C:\Users\Oece8\source\repos\PCFORGE\DataAccsesLayer\bin\Debug\DataAccsesLayer.pdb
+C:\Users\Oece8\source\repos\PCFORGE\DataAccsesLayer\obj\Debug\DataAccsesLayer.csproj.AssemblyReference.cache
+C:\Users\Oece8\source\repos\PCFORGE\DataAccsesLayer\obj\Debug\DataAccsesLayer.csproj.CoreCompileInputs.cache
+C:\Users\Oece8\source\repos\PCFORGE\DataAccsesLayer\obj\Debug\DataAccsesLayer.dll
+C:\Users\Oece8\source\repos\PCFORGE\DataAccsesLayer\obj\Debug\DataAccsesLayer.pdb
